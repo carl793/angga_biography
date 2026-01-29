@@ -1,0 +1,183 @@
+.headline {
+font-family: 'Franklin Gothic Medium';
+font-size: x-large;
+font-weight: 500;
+font-style: italic;
+}
+
+.header {
+    background-color: rgb(230, 241, 241);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.header img {
+    width: 150px;
+    height: auto;
+    border-width: 8px;
+    border-color: solid brown;
+    border-radius:100%;
+}
+
+.section {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 10;
+    font-style:oblique;
+    padding: 20px;
+}
+
+.proglang {
+    font-family: Helvetica;
+    font-size: large;
+    font-weight: 100;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top:8px;
+    padding: 50px;
+}
+
+.HTML, .CSS, .Javascript, .Java, .Python, .MYSQL {
+    background-color: whitesmoke;
+    border: 1px solid(239, 244, 247);
+    border-radius: 15px;
+    padding: 20px;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition:0.5s;
+}
+
+.htmlicon {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.cssicon {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.jsicon {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.javaicon {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.pythonicon {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.sqlicon {
+    width: 50px;
+    height: 50px;
+    display: block;
+    margin: 0 auto 15px auto;
+}
+
+.htmlicon, .cssicon, .jsicon, .javaicon, .pythonicon, .sqlicon {
+    justify-content: center;
+}
+
+
+.projects-container {
+    font-family: Helvetica;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.project-card {
+    background-color: whitesmoke;
+    border: 1px solid rgb(239, 244, 247);
+    border-radius: 15px;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+
+.image-box {
+    background-color: #ddd;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    color: #555;
+    border: 2px dashed #bbb;
+}
+
+.contact-info {
+    font-family: 'Arial Narrow Bold';
+    padding: 20px;
+    line-height: 1.6;
+}
+
+
+.footer {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    color: gray;
+}
+
+.section-title {
+    margin-left: 20px;
+}
+
+.project-img {
+    width: 100%;       
+    height: 250px;     
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+html {
+    scroll-behavior: smooth; 
+}
+
+.navbar {
+    background-color: #333; 
+    padding: 10px 0;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.navbar a:hover {
+    color: #add8e6; 
+}
